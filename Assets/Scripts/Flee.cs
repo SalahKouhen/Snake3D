@@ -46,9 +46,9 @@ public class Flee : MonoBehaviour
 
             foreach (var co in nearbyCo)
             {
-                if (co.tag == "Bound")
+                if (co.tag == "Bound" || co.tag == "InvisiWall")
                 {
-                    rb.velocity += Vector3.up;
+                    rb.velocity -= (rb.position - co.ClosestPoint(rb.position)).normalized;
 
                 }
                 else if(co.tag == "Player")

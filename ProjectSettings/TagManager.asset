@@ -7,6 +7,8 @@ TagManager:
   - Body
   - SnakeFood
   - Bound
+  - Chicken
+  - InvisiWall
   layers:
   - Default
   - TransparentFX

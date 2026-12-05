@@ -11,10 +11,13 @@ public class Consume : MonoBehaviour
     public GameObject body;
     private ExtendBody extendbody;
 
+    private FoodSpawn foodSpawnScript;
+
     // Start is called before the first frame update
     void Start()
     {
         extendbody = body.GetComponent<ExtendBody>();
+        foodSpawnScript = GameObject.Find("Spawner").GetComponent<FoodSpawn>();
     }
 
     // Update is called once per frame
@@ -30,6 +33,7 @@ public class Consume : MonoBehaviour
             score++;
             scoreGame.text = "Score: " + score;
             extendbody.ExtendSnake();
+            foodSpawnScript.foodNum--;
         }
     }
 }
