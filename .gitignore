@@ -61,3 +61,7 @@ sysinfo.txt
 # Crashlytics generated file
 crashlytics-build.properties
 
+
+# Third-party Unity Asset Store packs (licence forbids redistribution; import them yourself)
+Assets/AssetStore/
+Assets/AssetStore.meta
